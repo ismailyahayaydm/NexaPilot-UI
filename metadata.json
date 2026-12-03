@@ -1,0 +1,6 @@
+{
+  "name": "NexaPilot UI",
+  "description": "A premium, modern, multipurpose SaaS and business administration dashboard template built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

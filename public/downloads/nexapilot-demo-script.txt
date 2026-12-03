@@ -1,0 +1,21 @@
+NexaPilot UI — Product Walkthrough Voiceover Script
+Recommended Voice: Clear young male narrator (~145 WPM, ~45 seconds)
+
+[Scene 1 — Intro]
+Welcome to NexaPilot UI, a modern multipurpose SaaS and business admin dashboard built with React, TypeScript, and Tailwind CSS.
+
+[Scene 2 — Executive Overview]
+On the Executive Overview, teams can monitor total revenue, active subscriptions, and monthly recurring revenue alongside interactive charts and recent orders.
+
+[Scene 3 — Analytics & Dark Mode]
+Switch effortlessly between light and dark mode on the Analytics view, featuring custom date ranges, conversion funnels, and one-click CSV exports.
+
+[Scene 4 — Users & Data Tables]
+Manage workspace members, roles, and permissions using fast searchable data tables with instant filtering, pagination, and validated forms.
+
+[Scene 5 — Billing & Invoices]
+Handle subscriptions, products, and itemized client invoices with print-ready PDF layouts and downloadable statements.
+
+[Scene 6 — Outro]
+Clean, modular, and easy to customize for your next SaaS or client project. Get started with NexaPilot UI today.
+
